@@ -15,4 +15,4 @@ These are independent concepts for fictional businesses. They demonstrate workin
 
 I work with HTML, CSS, JavaScript and Node.js, using AI assistance within a workflow of direction, implementation, testing and review.
 
-[View my work and contact me on Upwork](https://www.upwork.com/freelancers/~016f60ebc0752c6858)
+[View my work at pats.design](https://pats.design)
